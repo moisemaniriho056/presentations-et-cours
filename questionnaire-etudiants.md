@@ -100,7 +100,7 @@ Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Rép
   - Réponse :
 - Dans le développement logiciel, que faites-vous avec l'IA ?
   - [ oui] Compléter du code
-  - [ oui] Générer des fonctions ou des classes
+  - [oui] Générer des fonctions ou des classes
   - [ ] Écrire des tests
   - [ oui] Refactorer
   - [ oui] Expliquer du code existant
@@ -127,13 +127,13 @@ Cochez les cases avec un `x` (`[x]`). Écrivez vos réponses sous chaque « Rép
 ## 7. Attentes
 
 - Qu'attendez-vous de ce module ? (trois points au maximum)
-  - Attente 1 :
-  - Attente 2 :
-  - Attente 3 :
+  - Attente 1 : Comprendre et savoir appliquer les principes SOLID et les design patterns
+  - Attente 2 : Progresser en TDD, refactoring et tests (y compris les mocks).
+  - Attente 3 : Savoir utiliser l'IA pour générer/refactorer, puis critiquer et sécuriser le résultat.
 - Quelle utilisation professionnelle prévoyez-vous des patrons et architectures vus en cours ?
-  - Réponse :
+  - Réponse :Concevoir du code plus maintenable et testable sur mes projets (alternance et projets perso).
 - Un sujet que vous voudriez absolument voir traiter :
-  - Réponse :
+  - Réponse : architecture hexagonale, mocking, ou tests d'architecture
 - Un sujet que vous voudriez éviter :
   - Réponse :
 - Préférez-vous des exercices plutôt :
